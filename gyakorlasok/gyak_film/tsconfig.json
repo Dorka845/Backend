@@ -3,9 +3,6 @@
 		"target": "esnext",
 		"module": "nodenext",
 		"moduleResolution": "nodenext",
-		"allowImportingTsExtensions": true,
-		"noEmit": true,
-
 
 		"rootDir": "src",
 		"outDir": "lib",
@@ -15,6 +12,8 @@
 		"strictFunctionTypes": true,
 		"strictNullChecks": true,
 		"strictPropertyInitialization": true,
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
 
 		"forceConsistentCasingInFileNames": true,
 		"noImplicitAny": true,
